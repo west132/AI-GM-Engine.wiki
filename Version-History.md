@@ -1,6 +1,23 @@
-# Version History
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Version History</h1>
+<p>Every version, oldest first, with what changed and why. Dates are 2026. The full technical changelog from v5.3 on is in <a href="https://github.com/west132/AI-GM-Engine/blob/main/CHANGELOG_NEW_ENGINE.md"><code>CHANGELOG_NEW_ENGINE.md</code></a>.</p>
+<p>Version numbers: <strong>vX</strong> = structural change, <strong>vX.Y</strong> = rule fix, <strong>vX.Y.Z</strong> = wording only. A version is only bumped after a test run, so a version can collect several fixes before its number changes.</p>
+<hr>
+<h2>v1: the first NEW ENGINE</h2>
 
-Every version, oldest first, with what changed and why. Dates are 2026. The full technical changelog from v5.3 on is in [`CHANGELOG_NEW_ENGINE.md`](https://github.com/west132/AI-GM-Engine/blob/main/CHANGELOG_NEW_ENGINE.md).
+Version | Date | What changed | Why
+-- | -- | -- | --
+v1.0 | Sept 23 | Rebuilt from GAME_RULES v8.0.2 | Move to Claude and a clean restart
+v1.1 | Sept | A save that is due gets made at once | The GM asked before saving
+v1.2 | Sept | Item points spendable anywhere, any time | They had been tied to shops and channels
+v1.3 | Sept | One roll per exchange for the player's side; no invented combat systems; version in file names | Skyrim: Torvald died from double rolls and made-up combat rules
+
+</body></html><!--EndFragment-->
+</body>
+</html># Version History
+
+Every version, oldest first, with what changed and why. Dates are 2026. The full technical changelog from v5.3 on is in [`[CHANGELOG_NEW_ENGINE.md](https://github.com/west132/AI-GM-Engine/blob/main/CHANGELOG_NEW_ENGINE.md)`](https://github.com/west132/AI-GM-Engine/blob/main/CHANGELOG_NEW_ENGINE.md).
 
 Version numbers: **vX** = structural change, **vX.Y** = rule fix, **vX.Y.Z** = wording only. A version is only bumped after a test run, so a version can collect several fixes before its number changes.
 
@@ -67,3 +84,6 @@ Version numbers: **vX** = structural change, **vX.Y** = rule fix, **vX.Y.Z** = w
 | v6.1 | Oct 30 | Full GM-Δ record back in every turn; full AI_RULES restored | AC Syndicate: the cut removed guards, and a hidden GM-Δ let the GM quietly do nothing |
 | v6.2 | Nov 4 | Full rule audit: wording and wiring fixed, one rule in one place, helper lists event-triggered dues | AC restart: unclear first scene, dues that never fired, NPCs pitying enemies |
 | v6.3 | Nov 10 | **JOIN AIM**: an NPC who joins the PC keeps, adopts or has no goal depending on their own want and ties; an NPC's own want or fear counts first in answers; a character trait sets what an NPC tries, never whether it works | The Sheet Anchor: an ally lost his own aim and became the PC's sidekick |
+| v6.4 | Nov 30 | **Battles** module (mass_battle, on by default): units have a role, a T1–T4 tier, a source (levy, standing, hired, sworn) and a condition; four phases over up to three fronts; ForceMod (the force tier gap) in ToolMod's place, no headcount maths. Realms get population and civil tiers that set army sizes. AI_RULES: never size an army to make a fight harder, fairer or more dramatic | CK3 Britain 867: when the PC went to Ireland the armies there grew huge; all army types were the same |
+| v6.5 | Dec 2 | **Player input**: "go on" / "continue" accepts the GM's open suggestions, cost and risk as shown; a direct order is carried out with physical detail only, and the PC says or does nothing the player didn't; after an order, time runs only as far as the order covers | CK3 London run: the GM added to the player's words and pushed actions further than ordered, without asking back |
+| v6.5 | Dec 2 | Skill growth: the Difficulty route counts from 13 (was 15); up to 3 evidence credits per skill per growth period (was 1). Made before any v6.5 run, so the version stayed | Skills never reached their tier limits |
