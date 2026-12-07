@@ -1,6 +1,6 @@
 # History
 
-The project in eras, oldest first. Exact changes per version are on [Version History](Version-History).
+The project in eras, oldest first. Exact changes per version are on [[Version History](https://claude.ai/chat/Version-History)](Version-History).
 
 ---
 
@@ -58,7 +58,7 @@ v5.1 and v5.2 improved how backgrounds are written: multi-thread mysteries, a st
 
 v5.3 added **chapters**. Long campaigns become a new background built from the last chapter's final state, so saves don't grow forever.
 
-## v6: zone stability (Oct 23 – Nov 10)
+## v6: zone stability (Oct 23 – Dec 2)
 
 By v5.4, some parts of the engine had never fired in play. Random encounters and skill tier limits had never come up, and the GM had started avoiding fights.
 
@@ -67,6 +67,10 @@ v6.0 brought in **zone stability**. Each place has a **surface** (how calm it lo
 Item points were redesigned, prices started following a real-world economy model, and old features that didn't work were dropped: save encoding, the romance block, the round-80 reminder.
 
 v6.0 went through several trims. One cut AI_RULES from 10.8 KB to 3.8 KB, which went too far. v6.1 restored the full AI_RULES and put the whole GM-Δ record back in every turn. v6.2 was a full audit of wording and wiring. v6.3 made NPCs who join the player keep their own goals instead of becoming the player's sidekick.
+
+The CK3 Britain 867 games led to the last two versions. In the first run, the armies in Ireland grew huge when the player arrived, and every army type was the same. v6.4 added **battles**: units with roles, T1–T4 tiers and sources (levies, standing troops, hired, sworn), and realms whose population and civil tiers decide how big an army can be.
+
+The London run on v6.4 showed a different problem: the GM kept adding to the player's words and pushing actions further than ordered. v6.5 made the player's input exact: "go on" accepts the GM's suggestions, and a direct order is carried out as said, nothing more. Skills were also made to grow faster. The Witcher: Griffin Graduate run, past 120 rounds on v6.5, shows v6.5 works.
 
 ## What stayed the same
 
