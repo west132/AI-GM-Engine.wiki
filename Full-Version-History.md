@@ -567,6 +567,7 @@ v8.1 to v8.3 (2026-09-15 to 2026-09-16) were an abandoned branch, not part of th
 - New section on equipment power tiers.
 - New section on rewards and payoff: meaningful, believable payoff for meaningful player effort, evaluated when the effort resolves.
 - The end-of-specification checklist gained items on meaningful payoff, XP and level progression, and equipment power.
+- The runtime formula gained xp_progression and equipment_scaling.
 
 ### GAME_RULES v4.0 — 2026-09-04
 
@@ -1141,7 +1142,7 @@ v8.1 至 v8.3（2026-09-15 至 2026-09-16）是被放弃的分支，不属于通
 - 随机事件判定门槛改用执行语法写明：目标之间原始 2d10 阈值 >= 15，目标进行中 > 18；因果事件豁免；通过后可生成一个由当前状态推导的合理事件。
 - 只存一次规则以“必须”形式写明，并附来源与归属表头：每个实质事实只有一个自然的权威归属者，子系统只读取或引用，不得创建相互竞争的副本。
 - 存档门槛纪律及加载权威、投影归属、序列化与加载、存档校验（SAVE_VALIDATION）改用执行语法写明：校验成功之前，不得报告存档完成。
-- 案件起因引用、“要求不是起因”以“不得”形式写明：目标、追踪器、发展线只评估状态，不得生成它们所需要的东西；结束一个目标或发展线绝不能自动生成新任务。
+- 案件起因引用、“需求不是起因”以“不得”形式写明：目标、追踪器、发展线只评估状态，不得生成它们所需要的东西；结束一个目标或发展线绝不能自动生成新任务。
 
 ### GAME_RULES v5.2 — 2026-09-10
 
